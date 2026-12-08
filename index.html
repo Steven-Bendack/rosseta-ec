@@ -2,2216 +2,424 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>Rosetta Stone Universitario — Cursos y Horas al 100% (A1 a C1)</title>
-  <meta name="description" content="Resolvemos tu curso completo y horas de Rosetta Stone para cualquier universidad. Niveles A1, A2, B1, B2 y C1 por $20 USD. 100% Confiable.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RosettaEC · Tu Rosetta Stone al 100%, de A1 a C1, por $20</title>
+  <meta name="description" content="Dejamos tu curso de Rosetta Stone al 100%: módulos, horas y evaluaciones de A1 a C1, para cualquier universidad. $20 por todo el curso, pagas $10 al inicio.">
+  <meta property="og:title" content="Tu Rosetta Stone al 100%, de A1 a C1, por $20">
+  <meta property="og:description" content="Módulos, horas y evaluaciones resueltos. Pagas $10 al inicio y $10 cuando compruebes tu A1.">
+  <meta property="og:image" content="https://rosseta-ec.mineral-ec.com/video-thumb-15.jpg">
+  <meta name="theme-color" content="#0b3c6e">
   <link rel="icon" type="image/png" href="rosetta-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     :root {
-      --rosetta-blue: #0077c8;
-      --rosetta-navy: #002d62;
-      --rosetta-cyan: #38bdf8;
-      --rosetta-sky: #e0f2fe;
-      --rosetta-yellow: #f59e0b;
-      --bg-white: #ffffff;
-      --bg-alt: #f8fafc;
-      --text-dark: #0f172a;
-      --text-gray: #475569;
-      --text-muted: #64748b;
-      --border-color: #e2e8f0;
-      --shadow-soft: 0 4px 20px -2px rgba(0, 119, 200, 0.08);
-      --shadow-hover: 0 16px 32px -4px rgba(0, 119, 200, 0.16);
-      --radius-xl: 24px;
-      --radius-lg: 16px;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      -webkit-text-size-adjust: 100%;
-    }
-
-    body {
-      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
-      background-color: var(--bg-white);
-      color: var(--text-dark);
-      line-height: 1.6;
-      overflow-x: hidden;
-      width: 100%;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* ── BARRA SUPERIOR NOTICIA ── */
-    .top-announcement {
-      background: linear-gradient(90deg, var(--rosetta-navy) 0%, var(--rosetta-blue) 100%);
-      color: #ffffff;
-      text-align: center;
-      padding: 0.45rem 1rem;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.01em;
-      line-height: 1.4;
-    }
-    .top-announcement span {
-      background: var(--rosetta-yellow);
-      color: #000;
-      padding: 0.12rem 0.55rem;
-      border-radius: 50px;
-      font-size: 0.72rem;
-      font-weight: 800;
-      margin-right: 0.4rem;
-      display: inline-block;
-    }
-
-    /* ── HEADER / NAV ── */
-    header {
-      position: sticky;
-      top: 0;
-      background: rgba(255, 255, 255, 0.98);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-color);
-      z-index: 1000;
-    }
-
-    .nav-wrapper {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0.65rem 1.25rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      text-decoration: none;
-      min-width: 0;
-      flex-shrink: 1;
-    }
-
-    .brand-logo-img {
-      height: 42px;
-      width: auto;
-      object-fit: contain;
-      filter: drop-shadow(0 3px 5px rgba(0, 119, 200, 0.2));
-      flex-shrink: 0;
-    }
-
-    .brand-titles {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .brand-title {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      letter-spacing: -0.02em;
-      line-height: 1.1;
-      white-space: nowrap;
-    }
-
-    .brand-title span {
-      color: var(--rosetta-blue);
-    }
-
-    .brand-sub {
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--rosetta-yellow);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.75rem;
-      list-style: none;
-      align-items: center;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--text-gray);
-      font-size: 0.92rem;
-      font-weight: 600;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover {
-      color: var(--rosetta-blue);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      flex-shrink: 0;
-    }
-
-    .btn-ig-nav {
-      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-      color: #ffffff;
-      padding: 0.5rem 0.95rem;
-      border-radius: 50px;
-      font-weight: 700;
-      font-size: 0.82rem;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      box-shadow: 0 3px 8px rgba(220, 39, 67, 0.25);
-      transition: all 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .btn-header-cta {
-      background: var(--rosetta-blue);
-      color: #ffffff;
-      padding: 0.52rem 1.15rem;
-      border-radius: 50px;
-      font-weight: 700;
-      font-size: 0.85rem;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      box-shadow: 0 3px 10px rgba(0, 119, 200, 0.25);
-      transition: all 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .menu-toggle {
-      display: none;
-      background: none;
-      border: none;
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      cursor: pointer;
-      color: var(--rosetta-navy);
-      align-items: center;
-      justify-content: center;
-      padding: 0;
-    }
-
-    /* ── MOBILE MENU DRAWER ── */
-    .mobile-menu {
-      position: fixed;
-      top: 61px;
-      left: 0;
-      right: 0;
-      background: #ffffff;
-      border-bottom: 2px solid #bae6fd;
-      padding: 1.25rem 1.5rem 2rem;
-      box-shadow: 0 20px 30px rgba(0,0,0,0.12);
-      display: none;
-      flex-direction: column;
-      gap: 1rem;
-      z-index: 999;
-      transform: translateY(-10px);
-      opacity: 0;
-      transition: all 0.25s ease;
-    }
-
-    .mobile-menu.open {
-      display: flex;
-      transform: translateY(0);
-      opacity: 1;
-    }
-
-    .mobile-menu a {
-      text-decoration: none;
-      color: var(--text-dark);
-      font-size: 1.05rem;
-      font-weight: 700;
-      padding: 0.5rem 0;
-      border-bottom: 1px solid #f1f5f9;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .mobile-menu a:hover {
-      color: var(--rosetta-blue);
-    }
-
-    /* ── HERO ── */
-    .hero {
-      position: relative;
-      padding: 4.5rem 1.25rem 3.5rem;
-      background: linear-gradient(180deg, #f0f7fc 0%, #ffffff 75%, var(--bg-alt) 100%);
-      overflow: hidden;
-    }
-
-    .hero-container {
-      max-width: 1140px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      align-items: center;
-      gap: 3.5rem;
-    }
-
-    .hero-content {
-      text-align: left;
-    }
-
-    .hero-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: #ffffff;
-      border: 1px solid #bae6fd;
-      padding: 0.4rem 1.1rem;
-      border-radius: 50px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--rosetta-blue);
-      box-shadow: 0 2px 8px rgba(0, 119, 200, 0.08);
-      margin-bottom: 1.25rem;
-      max-width: 100%;
-    }
-
-    .hero-pill-badge {
-      background: var(--rosetta-blue);
-      color: white;
-      font-size: 0.7rem;
-      padding: 0.15rem 0.55rem;
-      border-radius: 50px;
-      flex-shrink: 0;
-    }
-
-    .hero-title {
-      font-family: 'Outfit', sans-serif;
-      font-size: clamp(2.2rem, 5.2vw, 3.6rem);
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.25rem;
-    }
-
-    .hero-title .highlight-blue {
-      color: var(--rosetta-blue);
-    }
-
-    .hero-desc {
-      font-size: 1.1rem;
-      color: var(--text-gray);
-      margin-bottom: 2rem;
-      line-height: 1.7;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 0.85rem;
-      flex-wrap: wrap;
-      margin-bottom: 2.25rem;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--rosetta-blue) 0%, #0284c7 100%);
-      color: #ffffff;
-      padding: 0.95rem 2rem;
-      border-radius: 50px;
-      font-size: 1rem;
-      font-weight: 700;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      box-shadow: 0 8px 24px rgba(0, 119, 200, 0.35);
-      transition: all 0.25s ease;
-      min-height: 50px;
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(0, 119, 200, 0.45);
-    }
-
-    .btn-secondary {
-      background: #ffffff;
-      color: var(--rosetta-navy);
-      border: 1.5px solid var(--border-color);
-      padding: 0.95rem 1.8rem;
-      border-radius: 50px;
-      font-size: 1rem;
-      font-weight: 700;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
-      transition: all 0.2s ease;
-      min-height: 50px;
-    }
-
-    .btn-secondary:hover {
-      background: #f1f5f9;
-      border-color: #cbd5e1;
-    }
-
-    .hero-badges-bar {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border-color);
-      text-align: center;
-    }
-
-    .hero-stat h4 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--rosetta-blue);
-      line-height: 1.1;
-    }
-
-    .hero-stat p {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-weight: 600;
-      margin-top: 0.2rem;
-    }
-
-    /* ── HERO IMAGE CARD ── */
-    .hero-visual {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-    }
-
-    .hero-card {
-      background: #ffffff;
-      border: 1px solid #bae6fd;
-      border-radius: var(--radius-xl);
-      padding: 2.75rem 2rem;
-      box-shadow: var(--shadow-hover);
-      text-align: center;
-      position: relative;
-      width: 100%;
-      max-width: 380px;
-    }
-
-    .hero-card-badge {
-      position: absolute;
-      top: -13px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--rosetta-yellow);
-      color: #000000;
-      font-size: 0.75rem;
-      font-weight: 800;
-      padding: 0.3rem 1rem;
-      border-radius: 50px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      white-space: nowrap;
-    }
-
-    .hero-logo-large {
-      height: 125px;
-      width: auto;
-      object-fit: contain;
-      margin: 0.5rem auto 1.25rem;
-      filter: drop-shadow(0 8px 14px rgba(0, 119, 200, 0.25));
-      animation: float 4s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-7px); }
-    }
-
-    .hero-card h3 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      margin-bottom: 0.4rem;
-    }
-
-    .hero-card p {
-      font-size: 0.9rem;
-      color: var(--text-gray);
-      margin-bottom: 1.25rem;
-    }
-
-    .hero-card-tags {
-      display: flex;
-      justify-content: center;
-      gap: 0.4rem;
-      flex-wrap: wrap;
-    }
-
-    .hero-tag {
-      background: var(--rosetta-sky);
-      color: var(--rosetta-blue);
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.25rem 0.75rem;
-      border-radius: 50px;
-    }
-
-    /* ── SECTIONS COMUNES ── */
-    section {
-      padding: 4.5rem 1.25rem;
-      width: 100%;
-    }
-
-    .container {
-      max-width: 1140px;
-      margin: 0 auto;
-      width: 100%;
-    }
-
-    .section-head {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 3rem;
-    }
-
-    .section-eyebrow {
-      font-size: 0.8rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--rosetta-blue);
-      margin-bottom: 0.4rem;
-      display: inline-block;
-    }
-
-    .section-heading {
-      font-family: 'Outfit', sans-serif;
-      font-size: clamp(1.8rem, 3.8vw, 2.6rem);
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      letter-spacing: -0.02em;
-      margin-bottom: 0.65rem;
-      line-height: 1.2;
-    }
-
-    .section-subtitle {
-      font-size: 1rem;
-      color: var(--text-gray);
-    }
-
-    /* ── VIDEO DE CONFIANZA ── */
-    .video-section {
-      background: linear-gradient(180deg, #f0f7fc 0%, #ffffff 100%);
-      border-top: 1px solid #e0f2fe;
-      border-bottom: 1px solid #e0f2fe;
-    }
-
-    .video-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      gap: 3rem;
-      max-width: 1040px;
-      margin: 0 auto;
-    }
-
-    .video-phone-wrap {
-      position: relative;
-      max-width: 290px;
-      margin: 0 auto;
-      border-radius: 36px;
-      padding: 9px;
-      background: linear-gradient(135deg, #002d62 0%, #0077c8 100%);
-      box-shadow: 0 16px 36px -6px rgba(0, 119, 200, 0.4);
-      width: 100%;
-    }
-
-    .video-phone-screen {
-      position: relative;
-      border-radius: 28px;
-      overflow: hidden;
-      background: #000000;
-      aspect-ratio: 9 / 19.5;
-    }
-
-    .video-phone-screen video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .video-trust-info {
-      text-align: left;
-    }
-
-    .trust-pill-tag {
-      background: #dcfce7;
-      color: #15803d;
-      border: 1px solid #86efac;
-      padding: 0.35rem 0.95rem;
-      border-radius: 50px;
-      font-size: 0.82rem;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      margin-bottom: 1rem;
-    }
-
-    .video-trust-info h3 {
-      font-family: 'Outfit', sans-serif;
-      font-size: clamp(1.7rem, 3.4vw, 2.3rem);
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      line-height: 1.2;
-      margin-bottom: 1rem;
-    }
-
-    .video-trust-info p {
-      font-size: 1rem;
-      color: var(--text-gray);
-      margin-bottom: 1.5rem;
-      line-height: 1.65;
-    }
-
-    .trust-points-list {
-      list-style: none;
-      margin-bottom: 2rem;
-    }
-
-    .trust-points-list li {
-      padding: 0.55rem 0;
-      display: flex;
-      align-items: flex-start;
-      gap: 0.65rem;
-      font-size: 0.92rem;
-      color: var(--text-dark);
-      font-weight: 600;
-    }
-
-    .trust-bullet {
-      width: 22px;
-      height: 22px;
-      background: #e0f2fe;
-      color: var(--rosetta-blue);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.78rem;
-      flex-shrink: 0;
-      margin-top: 0.15rem;
-    }
-
-    
-    /* ── EVIDENCIAS Y PRUEBAS REALES ── */
-    .trust-evidence-block {
-      margin-top: 4.5rem;
-      padding-top: 3.5rem;
-      border-top: 1px solid #e0f2fe;
-    }
-
-    .evidence-head {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 2.5rem;
-    }
-
-    .evidence-badge-tag {
-      background: #eff6ff;
-      color: var(--rosetta-blue);
-      border: 1px solid #bfdbfe;
-      padding: 0.35rem 0.95rem;
-      border-radius: 50px;
-      font-size: 0.8rem;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      margin-bottom: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .evidence-head h4 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.9rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      line-height: 1.25;
-      margin-bottom: 0.6rem;
-    }
-
-    .evidence-head p {
-      color: var(--text-gray);
-      font-size: 0.96rem;
-      line-height: 1.6;
-    }
-
-    .evidence-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .evidence-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
-      transition: all 0.3s ease;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .evidence-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 28px rgba(0, 119, 200, 0.12);
-      border-color: #93c5fd;
-    }
-
-    .evidence-img-wrap {
-      position: relative;
-      background: #0f172a;
-      overflow: hidden;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 260px;
-    }
-
-    .evidence-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      transition: transform 0.35s ease;
-    }
-
-    .evidence-img-wrap:hover img {
-      transform: scale(1.04);
-    }
-
-    .evidence-zoom-hint {
-      position: absolute;
-      bottom: 0.75rem;
-      right: 0.75rem;
-      background: rgba(15, 23, 42, 0.75);
-      backdrop-filter: blur(4px);
-      color: #ffffff;
-      padding: 0.3rem 0.65rem;
-      border-radius: 50px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      pointer-events: none;
-      transition: opacity 0.2s ease;
-    }
-
-    .evidence-content {
-      padding: 1.25rem 1.25rem 1.5rem;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-    }
-
-    .evidence-tag {
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 0.45rem;
-    }
-    .evidence-tag-official { color: #16a34a; }
-    .evidence-tag-whatsapp { color: #0284c7; }
-    .evidence-tag-student { color: #8b5cf6; }
-
-    .evidence-content h5 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      line-height: 1.35;
-      margin-bottom: 0.4rem;
-    }
-
-    .evidence-content p {
-      font-size: 0.86rem;
-      color: var(--text-gray);
-      line-height: 1.5;
-      margin-bottom: 0.85rem;
-      flex-grow: 1;
-    }
-
-    .btn-view-evidence {
-      background: #f1f5f9;
-      color: var(--rosetta-navy);
-      border: none;
-      border-radius: 8px;
-      padding: 0.5rem 0.85rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      transition: all 0.2s ease;
-      width: 100%;
-    }
-
-    .btn-view-evidence:hover {
-      background: var(--rosetta-blue);
-      color: #ffffff;
-    }
-
-    /* Modal / Lightbox */
-    .lightbox-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(10, 15, 26, 0.88);
-      backdrop-filter: blur(8px);
-      z-index: 100000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      opacity: 0;
-      transition: opacity 0.25s ease;
-    }
-
-    .lightbox-overlay.active {
-      display: flex;
-      opacity: 1;
-    }
-
-    .lightbox-content {
-      position: relative;
-      max-width: 92vw;
-      max-height: 92vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .lightbox-img {
-      max-width: 100%;
-      max-height: 82vh;
-      border-radius: 14px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
-      object-fit: contain;
-    }
-
-    .lightbox-caption {
-      color: #ffffff;
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-top: 0.85rem;
-      text-align: center;
-      background: rgba(0, 0, 0, 0.45);
-      padding: 0.4rem 1rem;
-      border-radius: 50px;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: -2.75rem;
-      right: 0;
-      background: rgba(255, 255, 255, 0.2);
-      border: none;
-      color: #ffffff;
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.4rem;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-
-    .lightbox-close:hover {
-      background: rgba(255, 255, 255, 0.35);
-    }
-
-    /* ── SECCIÓN INSTAGRAM ── */
-    .instagram-section {
-      background: #ffffff;
-      padding: 4.5rem 1.25rem;
-    }
-
-    .instagram-card-wrap {
-      max-width: 900px;
-      margin: 0 auto;
-      background: linear-gradient(135deg, #ffffff 0%, #fff5f7 50%, #f0f7fc 100%);
-      border: 1.5px solid #fecdd3;
-      border-radius: 28px;
-      padding: 3rem 2.5rem;
-      box-shadow: 0 12px 30px -4px rgba(225, 29, 72, 0.08);
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      gap: 2.5rem;
-    }
-
-    .instagram-badge-icon {
-      width: 60px;
-      height: 60px;
-      border-radius: 18px;
-      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 16px rgba(220, 39, 67, 0.28);
-      color: white;
-      margin-bottom: 1.25rem;
-    }
-
-    .instagram-card-content h3 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.85rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      line-height: 1.2;
-      margin-bottom: 0.5rem;
-    }
-
-    .instagram-card-content .ig-handle {
-      font-size: 1.1rem;
-      font-weight: 800;
-      color: #dc2743;
-      margin-bottom: 0.85rem;
-      display: inline-block;
-    }
-
-    .instagram-card-content p {
-      font-size: 0.95rem;
-      color: var(--text-gray);
-      margin-bottom: 1.5rem;
-      line-height: 1.6;
-    }
-
-    .btn-instagram-big {
-      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-      color: #ffffff;
-      padding: 0.85rem 1.8rem;
-      border-radius: 50px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      box-shadow: 0 6px 16px rgba(220, 39, 67, 0.3);
-      transition: all 0.25s ease;
-      min-height: 48px;
-    }
-
-    .instagram-preview-box {
-      background: #ffffff;
-      border: 1px solid #fbcfe8;
-      border-radius: 20px;
-      padding: 1.75rem 1.5rem;
-      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
-      text-align: center;
-    }
-
-    .ig-avatar {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
-      padding: 2.5px;
-      margin: 0 auto 0.85rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .ig-avatar-inner {
-      width: 100%;
-      height: 100%;
-      background: #ffffff;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-    }
-
-    .ig-avatar-inner img {
-      width: 55%;
-      height: auto;
-    }
-
-    .ig-preview-name {
-      font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: 1.15rem;
-      color: var(--rosetta-navy);
-    }
-
-    .ig-preview-tag {
-      font-size: 0.82rem;
-      color: #dc2743;
-      font-weight: 700;
-      margin-bottom: 0.85rem;
-    }
-
-    .ig-stats-row {
-      display: flex;
-      justify-content: center;
-      gap: 1.25rem;
-      padding-top: 0.85rem;
-      border-top: 1px solid #f1f5f9;
-    }
-
-    .ig-stat-col strong {
-      display: block;
-      font-size: 1.05rem;
-      color: var(--rosetta-navy);
-      font-weight: 800;
-    }
-
-    .ig-stat-col span {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-
-    /* ── HOW IT WORKS ── */
-    .steps-wrapper {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .step-box {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-xl);
-      padding: 2rem 1.75rem;
-      transition: all 0.3s ease;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .step-number {
-      width: 44px;
-      height: 44px;
-      background: linear-gradient(135deg, var(--rosetta-sky) 0%, #bae6fd 100%);
-      color: var(--rosetta-blue);
-      border-radius: 12px;
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.2rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1rem;
-    }
-
-    .step-box h3 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      margin-bottom: 0.5rem;
-    }
-
-    .step-box p {
-      font-size: 0.92rem;
-      color: var(--text-gray);
-      line-height: 1.6;
-    }
-
-    /* ── NIVELES ── */
-    .levels-card-wrap {
-      background: #ffffff;
-      border: 1.5px solid #e0f2fe;
-      border-radius: 24px;
-      padding: 3rem 2rem;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .levels-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 1rem;
-      margin-top: 2rem;
-    }
-
-    .level-item {
-      background: var(--bg-alt);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-lg);
-      padding: 1.5rem 1rem;
-      text-align: center;
-      transition: all 0.25s ease;
-    }
-
-    .level-item-badge {
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--rosetta-blue);
-      background: white;
-      border: 1px solid #bae6fd;
-      padding: 0.2rem 0.65rem;
-      border-radius: 50px;
-      display: inline-block;
-      margin-bottom: 0.6rem;
-    }
-
-    .level-item h4 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-    }
-
-    .level-item p {
-      font-size: 0.82rem;
-      color: var(--text-gray);
-      margin-top: 0.2rem;
-    }
-
-    /* ── PRICING CARD ── */
-    .pricing-container {
-      max-width: 520px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 2px solid var(--rosetta-blue);
-      border-radius: 28px;
-      padding: 3rem 2rem;
-      box-shadow: var(--shadow-hover);
-      text-align: center;
-      position: relative;
-      width: 100%;
-    }
-
-    .pricing-badge-top {
-      position: absolute;
-      top: -14px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: linear-gradient(135deg, var(--rosetta-blue) 0%, var(--rosetta-navy) 100%);
-      color: white;
-      font-size: 0.78rem;
-      font-weight: 800;
-      padding: 0.35rem 1.25rem;
-      border-radius: 50px;
-      box-shadow: 0 4px 12px rgba(0, 119, 200, 0.3);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      white-space: nowrap;
-    }
-
-    .pricing-container h3 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.4rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-    }
-
-    .pricing-container .pricing-sub {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-top: 0.2rem;
-    }
-
-    .pricing-amount-block {
-      margin: 1.5rem 0 0.4rem;
-      display: flex;
-      align-items: baseline;
-      justify-content: center;
-      gap: 0.2rem;
-    }
-
-    .price-sym {
-      font-size: 2rem;
-      font-weight: 800;
-      color: var(--rosetta-blue);
-    }
-
-    .price-main {
-      font-family: 'Outfit', sans-serif;
-      font-size: 3.8rem;
-      font-weight: 800;
-      color: var(--rosetta-navy);
-      line-height: 1;
-    }
-
-    .price-dec {
-      font-size: 1.8rem;
-      font-weight: 800;
-      color: var(--rosetta-blue);
-    }
-
-    .price-total-tag {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-gray);
-      margin-bottom: 1.75rem;
-    }
-
-    .features-list {
-      list-style: none;
-      text-align: left;
-      margin-bottom: 1.75rem;
-    }
-
-    .features-list li {
-      padding: 0.7rem 0;
-      border-bottom: 1px solid #f1f5f9;
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-size: 0.92rem;
-      color: var(--text-dark);
-      font-weight: 500;
-    }
-
-    .check-bullet {
-      width: 20px;
-      height: 20px;
-      background: var(--rosetta-sky);
-      color: var(--rosetta-blue);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.75rem;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    .pricing-highlight-box {
-      background: #fffbeb;
-      border: 1.5px solid #fde68a;
-      border-radius: var(--radius-lg);
-      padding: 1.15rem;
-      margin-bottom: 1.75rem;
-      text-align: left;
-    }
-
-    .pricing-highlight-box h5 {
-      color: #92400e;
-      font-size: 0.92rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-      margin-bottom: 0.3rem;
-    }
-
-    .pricing-highlight-box p {
-      font-size: 0.85rem;
-      color: #78350f;
-      line-height: 1.5;
-    }
-
-    /* ── COMPARACIÓN ── */
-    .comparison-wrapper {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    .comp-box {
-      border-radius: var(--radius-xl);
-      padding: 2.25rem 1.75rem;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .comp-danger {
-      background: #ffffff;
-      border: 1.5px solid #fecdd3;
-    }
-
-    .comp-danger h4 {
-      font-family: 'Outfit', sans-serif;
-      color: #e11d48;
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 1rem;
-    }
-
-    .comp-success {
-      background: #f0fdf4;
-      border: 2px solid #86efac;
-    }
-
-    .comp-success h4 {
-      font-family: 'Outfit', sans-serif;
-      color: #15803d;
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 1rem;
-    }
-
-    .comp-items {
-      list-style: none;
-    }
-
-    .comp-items li {
-      font-size: 0.92rem;
-      padding: 0.5rem 0;
-      color: var(--text-gray);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    /* ── FAQ ── */
-    .faq-wrapper {
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    .faq-card {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-lg);
-      margin-bottom: 0.85rem;
-      overflow: hidden;
-      transition: all 0.2s;
-    }
-
-    .faq-trigger {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 1.2rem 1.35rem;
-      text-align: left;
-      font-family: 'Outfit', sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--rosetta-navy);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      cursor: pointer;
-      gap: 0.5rem;
-    }
-
-    .faq-arrow {
-      font-size: 1rem;
-      color: var(--text-muted);
-      transition: transform 0.3s ease;
-      flex-shrink: 0;
-    }
-
-    .faq-card.open .faq-arrow {
-      transform: rotate(180deg);
-      color: var(--rosetta-blue);
-    }
-
-    .faq-body {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease;
-      background: #f8fafc;
-    }
-
-    .faq-body p {
-      padding: 1.2rem 1.35rem;
-      font-size: 0.92rem;
-      color: var(--text-gray);
-      line-height: 1.65;
-    }
-
-    /* ── CTA BANNER FINAL ── */
-    .cta-banner-wrap {
-      background: linear-gradient(135deg, var(--rosetta-navy) 0%, var(--rosetta-blue) 100%);
-      border-radius: 28px;
-      padding: 3.5rem 1.75rem;
-      text-align: center;
-      color: white;
-      box-shadow: 0 16px 36px rgba(0, 119, 200, 0.25);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .cta-banner-wrap h3 {
-      font-family: 'Outfit', sans-serif;
-      font-size: clamp(1.8rem, 4.2vw, 2.8rem);
-      font-weight: 800;
-      margin-bottom: 0.85rem;
-      line-height: 1.2;
-    }
-
-    .cta-banner-wrap p {
-      font-size: 1.05rem;
-      opacity: 0.92;
-      max-width: 600px;
-      margin: 0 auto 2rem;
-    }
-
-    .btn-cta-white {
-      background: #ffffff;
-      color: var(--rosetta-navy);
-      padding: 0.95rem 2.2rem;
-      border-radius: 50px;
-      font-size: 1.05rem;
-      font-weight: 800;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-      transition: all 0.25s ease;
-      min-height: 50px;
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--border-color);
-      background: #ffffff;
-      padding: 3rem 1.25rem 5rem;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.88rem;
-    }
-
-    .footer-brand {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      margin-bottom: 0.85rem;
-    }
-
-    .footer-logo {
-      height: 32px;
-      width: auto;
-    }
-
-    .footer-links-list {
-      margin-top: 1rem;
-      display: flex;
-      justify-content: center;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-    }
-
-    .footer-links-list a {
-      color: var(--rosetta-blue);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    /* ── WHATSAPP BOTON FLOTANTE ── */
-    .whatsapp-float-btn {
-      position: fixed;
-      bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
-      right: 1.5rem;
-      background: #25d366;
-      color: white;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
-      z-index: 9999;
-      transition: all 0.25s ease;
-      text-decoration: none;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .whatsapp-float-btn:hover, .whatsapp-float-btn:active {
-      transform: scale(1.1);
-      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6);
-    }
-
-    /* ═════════════════════════════════════════════════════════════════
-       RESPONSIVE & MOBILE DESIGN SYSTEM (PERFECTO PARA CELULARES)
-       ═════════════════════════════════════════════════════════════════ */
-    @media (max-width: 900px) {
-      .hero-container {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 2.25rem;
-      }
-      .hero-content {
-        text-align: center;
-      }
-      .hero-actions {
-        justify-content: center;
-      }
-      .video-grid {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 2.5rem;
-      }
-      .video-trust-info {
-        text-align: center;
-      }
-      .trust-points-list li {
-        justify-content: center;
-        text-align: left;
-      }
-      .instagram-card-wrap {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 2rem;
-        padding: 2.25rem 1.5rem;
-      }
-      .instagram-badge-icon {
-        margin-left: auto;
-        margin-right: auto;
-      }
-      .nav-links {
-        display: none;
-      }
-      .menu-toggle {
-        display: flex;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .top-announcement {
-        font-size: 0.75rem;
-        padding: 0.4rem 0.5rem;
-      }
-      .top-announcement span {
-        display: inline;
-        font-size: 0.68rem;
-        margin-right: 0.25rem;
-      }
-      .nav-wrapper {
-        padding: 0.55rem 0.85rem;
-      }
-      .brand-logo-img {
-        height: 36px;
-      }
-      .brand-title {
-        font-size: 1.15rem;
-      }
-      .brand-sub {
-        font-size: 0.62rem;
-      }
-      .btn-ig-nav span {
-        display: none;
-      }
-      .btn-ig-nav {
-        padding: 0.45rem;
-        width: 36px;
-        height: 36px;
-        border-radius: 50%;
-        justify-content: center;
-      }
-      .btn-header-cta {
-        padding: 0.45rem 0.85rem;
-        font-size: 0.78rem;
-      }
-      .hero {
-        padding: 2.5rem 1rem 2rem;
-      }
-      .hero-pill {
-        font-size: 0.76rem;
-        padding: 0.35rem 0.85rem;
-      }
-      .hero-title {
-        font-size: 2rem;
-      }
-      .hero-desc {
-        font-size: 0.95rem;
-      }
-      .hero-actions {
-        flex-direction: column;
-        width: 100%;
-      }
-      .btn-primary, .btn-secondary {
-        width: 100%;
-      }
-      .hero-badges-bar {
-        gap: 0.5rem;
-      }
-      .hero-stat h4 {
-        font-size: 1.3rem;
-      }
-      .hero-stat p {
-        font-size: 0.72rem;
-      }
-      .hero-card {
-        padding: 2rem 1.25rem;
-      }
-      .hero-logo-large {
-        height: 100px;
-      }
-      section {
-        padding: 3.5rem 1rem;
-      }
-      .video-phone-wrap {
-        max-width: 270px;
-      }
-      .levels-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.75rem;
-      }
-      .levels-card-wrap {
-        padding: 2rem 1rem;
-      }
-      .pricing-container {
-        padding: 2.5rem 1.25rem;
-      }
-      .price-main {
-        font-size: 3.2rem;
-      }
-      .comparison-wrapper {
-        grid-template-columns: 1fr;
-      }
-      .comp-box {
-        padding: 1.75rem 1.25rem;
-      }
-      .whatsapp-float-btn {
-        width: 54px;
-        height: 54px;
-        bottom: 1.25rem;
-        right: 1.25rem;
-      }
-    }
+      --azul: #1a8fd6;
+      --azul-osc: #0b3c6e;
+      --tinta: #0f1f33;
+      --gris: #4a5a6e;
+      --suave: #6b7a8c;
+      --papel: #f6f4ef;
+      --blanco: #ffffff;
+      --linea: #e3dfd6;
+      --amarillo: #e3b505;
+      --verde: #3fa34d;
+      --wa: #1faa53;
+      --radio: 18px;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: 'Figtree', system-ui, sans-serif; color: var(--tinta); background: var(--papel); line-height: 1.6; font-size: 17px; }
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3 { font-family: 'Bricolage Grotesque', 'Figtree', sans-serif; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+    .wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+    .num { font-variant-numeric: tabular-nums; }
+    :focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; border-radius: 6px; }
+
+    /* Botones */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform .15s ease, background .15s ease; }
+    .btn:active { transform: scale(.97); }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .btn-wa:hover { background: #17924a; }
+    .btn-linea { border: 2px solid var(--azul-osc); color: var(--azul-osc); }
+    .btn-linea:hover { background: var(--azul-osc); color: #fff; }
+    .btn svg { width: 20px; height: 20px; flex: none; }
+
+    /* Header */
+    header { position: sticky; top: 0; z-index: 30; background: rgba(246,244,239,.94); backdrop-filter: saturate(1.4) blur(8px); border-bottom: 1px solid var(--linea); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 20px; }
+    .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.25rem; color: var(--azul-osc); }
+    .marca img { height: 34px; width: auto; }
+    .marca b { color: var(--azul); font-weight: 800; }
+    .nav ul { display: flex; gap: 28px; list-style: none; }
+    .nav ul a { text-decoration: none; font-weight: 600; font-size: .95rem; color: var(--gris); }
+    .nav ul a:hover { color: var(--azul-osc); }
+    .nav .btn { min-height: 44px; padding: 0 18px; font-size: .92rem; }
+
+    /* Hero */
+    .hero { padding: 56px 0 72px; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+    .sello { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .85rem; color: var(--azul-osc); background: #fff; border: 1px solid var(--linea); padding: 6px 14px 6px 8px; border-radius: 999px; margin-bottom: 22px; }
+    .sello i { font-style: normal; background: var(--amarillo); color: var(--tinta); border-radius: 999px; padding: 2px 10px; font-weight: 800; }
+    .hero h1 { font-size: clamp(2.4rem, 5.4vw, 4.1rem); font-weight: 800; color: var(--azul-osc); margin-bottom: 20px; }
+    .hero h1 .precio-h { color: var(--azul); white-space: nowrap; }
+    .hero p.lead { font-size: 1.15rem; color: var(--gris); max-width: 34em; margin-bottom: 30px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+    .ticket { display: grid; grid-template-columns: repeat(3, auto); gap: 0; background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); width: fit-content; max-width: 100%; }
+    .ticket div { padding: 14px 22px; }
+    .ticket div + div { border-left: 1px dashed var(--linea); }
+    .ticket strong { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.45rem; color: var(--azul-osc); line-height: 1.1; }
+    .ticket span { font-size: .82rem; color: var(--suave); }
+
+    .telefono { position: relative; justify-self: center; width: min(320px, 100%); aspect-ratio: 654 / 1406; border-radius: 40px; background: #0b1420; padding: 10px; box-shadow: 0 30px 60px -24px rgba(11,60,110,.45); transform: rotate(2deg); }
+    .telefono video { width: 100%; height: 100%; object-fit: cover; border-radius: 31px; background: #000; }
+    .telefono .nota { position: absolute; left: -38px; bottom: 70px; background: #fff; border-radius: 14px; padding: 10px 14px; font-size: .85rem; font-weight: 600; box-shadow: 0 10px 30px -12px rgba(15,31,51,.35); transform: rotate(-4deg); display: flex; align-items: center; gap: 8px; }
+    .telefono .nota::before { content: ""; width: 22px; height: 22px; border-radius: 50%; background: var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat; flex: none; }
+
+    /* Secciones */
+    section { padding: 88px 0; }
+    .titulo { max-width: 40rem; margin-bottom: 44px; }
+    .titulo h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); color: var(--azul-osc); margin-bottom: 12px; }
+    .titulo p { color: var(--gris); font-size: 1.08rem; }
+    .etiqueta { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--azul); margin-bottom: 12px; }
+
+    /* Pruebas */
+    .pruebas { background: var(--azul-osc); color: #fff; }
+    .pruebas .titulo h2 { color: #fff; }
+    .pruebas .titulo p { color: #c6d6e8; }
+    .pruebas .etiqueta { color: var(--amarillo); }
+    .pruebas-grid { display: grid; grid-template-columns: 320px 1fr; gap: 28px; align-items: start; }
+    .captura { background: #fff; border-radius: var(--radio); overflow: hidden; cursor: zoom-in; border: 0; padding: 0; text-align: left; width: 100%; font: inherit; color: var(--tinta); }
+    .captura img { width: 100%; height: auto; }
+    .captura figcaption { padding: 14px 16px 16px; font-size: .92rem; color: var(--gris); }
+    .captura figcaption b { display: block; color: var(--tinta); font-size: 1rem; margin-bottom: 2px; }
+    .captura.alta img { max-height: 560px; object-fit: cover; object-position: top; }
+    .pila { display: grid; gap: 28px; grid-template-columns: 1fr 1fr; }
+    .pila .ancha { grid-column: 1 / -1; }
+    .pila .franja img { padding: 18px 18px 0; }
+
+    /* Cómo funciona */
+    .pasos { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--azul-osc); counter-reset: paso; }
+    .pasos li { padding: 26px 26px 0 0; counter-increment: paso; }
+    .pasos li::before { content: counter(paso); display: block; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 2.6rem; color: var(--azul); line-height: 1; margin-bottom: 14px; }
+    .pasos h3 { font-size: 1.25rem; margin-bottom: 8px; color: var(--azul-osc); }
+    .pasos p { color: var(--gris); font-size: .98rem; }
+
+    /* Niveles y precio */
+    .precio-sec { background: var(--blanco); border-block: 1px solid var(--linea); }
+    .precio-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px; align-items: start; }
+    .tabla { width: 100%; border-collapse: collapse; font-size: 1rem; }
+    .tabla th, .tabla td { text-align: left; padding: 16px 8px; border-bottom: 1px solid var(--linea); }
+    .tabla th { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--suave); font-weight: 700; }
+    .tabla td:first-child { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--azul-osc); width: 84px; }
+    .tabla td:last-child { text-align: right; color: var(--verde); font-weight: 700; white-space: nowrap; }
+    .nota-tabla { margin-top: 18px; color: var(--suave); font-size: .92rem; }
+
+    .tarjeta-precio { background: var(--papel); border: 2px solid var(--azul-osc); border-radius: 24px; padding: 32px; position: sticky; top: 96px; }
+    .tarjeta-precio .monto { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 4.6rem; color: var(--azul-osc); line-height: 1; }
+    .tarjeta-precio .monto small { font-size: 1.4rem; vertical-align: top; margin-right: 4px; }
+    .tarjeta-precio .bajo { font-weight: 700; margin: 6px 0 22px; }
+    .mitades { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 22px; }
+    .mitades div { background: #fff; border: 1px solid var(--linea); border-radius: 14px; padding: 12px 14px; }
+    .mitades strong { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.5rem; color: var(--azul-osc); display: block; line-height: 1.1; }
+    .mitades span { font-size: .85rem; color: var(--gris); }
+    .tarjeta-precio ul { list-style: none; margin-bottom: 26px; display: grid; gap: 8px; font-size: .96rem; color: var(--gris); }
+    .tarjeta-precio li { padding-left: 26px; position: relative; }
+    .tarjeta-precio li::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 8px; border-left: 3px solid var(--verde); border-bottom: 3px solid var(--verde); transform: rotate(-45deg); }
+    .tarjeta-precio .btn { width: 100%; }
+
+    /* Frase */
+    .frase { padding: 72px 0; }
+    .frase blockquote { max-width: 46rem; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; color: var(--azul-osc); line-height: 1.25; text-wrap: balance; }
+    .frase blockquote span { color: var(--azul); }
+
+    /* FAQ */
+    .faq { background: var(--blanco); border-top: 1px solid var(--linea); }
+    .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; }
+    details { border-bottom: 1px solid var(--linea); }
+    summary { list-style: none; cursor: pointer; padding: 22px 40px 22px 0; font-weight: 700; font-size: 1.08rem; position: relative; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 6px; top: 16px; font-size: 1.7rem; font-weight: 500; color: var(--azul); transition: transform .2s; }
+    details[open] summary::after { transform: rotate(45deg); }
+    details p { padding: 0 0 22px; color: var(--gris); max-width: 40rem; }
+
+    /* Cierre */
+    .cierre { background: var(--azul); color: #fff; padding: 80px 0; }
+    .cierre-grid { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .cierre h2 { font-size: clamp(1.9rem, 4vw, 3rem); max-width: 18ch; }
+    .cierre p { color: #e1f0fb; margin-top: 10px; }
+    .cierre .btn-wa { background: #fff; color: var(--azul-osc); }
+    .cierre .btn-wa:hover { background: var(--papel); }
+    .cierre .btn-wa svg { color: var(--wa); }
+
+    footer { padding: 30px 0 40px; font-size: .9rem; color: var(--suave); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    footer a { color: var(--azul-osc); font-weight: 600; }
+
+    /* WhatsApp flotante */
+    .wa-flota { position: fixed; z-index: 40; right: 20px; bottom: 20px; display: inline-flex; align-items: center; gap: 10px; background: var(--wa); color: #fff; text-decoration: none; font-weight: 700; padding: 0 22px; min-height: 54px; border-radius: 999px; box-shadow: 0 12px 30px -10px rgba(31,170,83,.6); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .25s, transform .25s; }
+    .wa-flota.ver { opacity: 1; transform: none; pointer-events: auto; }
+    .wa-flota svg { width: 22px; height: 22px; }
+
+    /* Lightbox */
+    .lb { position: fixed; inset: 0; z-index: 50; background: rgba(8,18,30,.88); display: none; align-items: center; justify-content: center; padding: 20px; }
+    .lb.abierto { display: flex; }
+    .lb img { max-height: 86vh; max-width: min(900px, 100%); border-radius: 12px; background: #fff; }
+    .lb button { position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #fff; font-size: 1.4rem; cursor: pointer; }
+
+    @media (max-width: 960px) {
+      .nav ul { display: none; }
+      .hero { padding: 36px 0 56px; }
+      .hero-grid, .pruebas-grid, .precio-grid, .faq-grid { grid-template-columns: 1fr; }
+      .hero-grid { gap: 48px; }
+      .telefono { width: min(280px, 78%); }
+      .telefono .nota { left: -26px; }
+      .pasos { grid-template-columns: 1fr 1fr; row-gap: 10px; }
+      .tarjeta-precio { position: static; }
+      .pruebas-grid .captura.alta img { max-height: 420px; }
+      section { padding: 64px 0; }
+      .wa-flota { left: 16px; right: 16px; bottom: 14px; justify-content: center; }
+    }
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .marca span.txt { font-size: 1.1rem; }
+      .ticket { grid-template-columns: 1fr 1fr 1fr; width: 100%; }
+      .ticket div { padding: 12px 12px; }
+      .ticket strong { font-size: 1.2rem; }
+      .hero-cta .btn { width: 100%; }
+      .pila { grid-template-columns: 1fr; }
+      .pasos { grid-template-columns: 1fr; }
+      .pasos li { padding-right: 0; }
+      .tabla td:first-child { width: 64px; font-size: 1.15rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
   </style>
 </head>
 <body>
 
-  <!-- ANNOUNCEMENT -->
-  <div class="top-announcement">
-    <span>OFERTA 2026</span> Resolvemos todos tus niveles asignados de Rosetta Stone antes del cierre de plataforma
-  </div>
-
-  <!-- HEADER -->
   <header>
-    <div class="nav-wrapper">
-      <a href="#" class="brand">
-        <img src="rosetta-logo.png" alt="Logo Rosetta Stone" class="brand-logo-img">
-        <div class="brand-titles">
-          <div class="brand-title">Rosetta<span>EC</span></div>
-          <div class="brand-sub">Apoyo Estudiantil Universitario</div>
-        </div>
-      </a>
-
-      <!-- Menú Desktop -->
-      <ul class="nav-links">
-        <li><a href="#confianza">100% Confiable</a></li>
-        <li><a href="#proceso">¿Cómo funciona?</a></li>
-        <li><a href="#niveles">Niveles</a></li>
-        <li><a href="#precio">Precios</a></li>
-        <li><a href="#instagram">Instagram <span style="font-size: 0.65rem; background: #e11d48; color: #fff; padding: 1px 6px; border-radius: 10px; font-weight: 800; vertical-align: middle;">NUEVO</span></a></li>
-        <li><a href="#faq">Preguntas</a></li>
+    <div class="wrap nav">
+      <a href="#" class="marca"><img src="rosetta-logo.png" alt="" width="22" height="34"><span class="txt">Rosetta<b>EC</b></span></a>
+      <ul>
+        <li><a href="#pruebas">Pruebas</a></li>
+        <li><a href="#como">Cómo funciona</a></li>
+        <li><a href="#precio">Niveles y precio</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
       </ul>
-
-      <!-- Botones de Acción Adaptados -->
-      <div class="nav-actions">
-        <a href="https://www.instagram.com/rossetaec/" class="btn-ig-nav" target="_blank" title="Instagram Oficial @rossetaec (Recién Creado)">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          <span>Instagram</span>
-        </a>
-
-        <a href="https://wa.me/593984343514?text=Hola%2C+necesito+ayuda+con+mi+curso+de+Rosetta+Stone" class="btn-header-cta" target="_blank">
-          WhatsApp
-        </a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Menú Desplegable Móvil -->
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#confianza" class="mobile-link"><span>🎥 100% Confiable (Video)</span> ➔</a>
-      <a href="#proceso" class="mobile-link"><span>📋 ¿Cómo funciona?</span> ➔</a>
-      <a href="#niveles" class="mobile-link"><span>🎯 Niveles Incluidos</span> ➔</a>
-      <a href="#precio" class="mobile-link"><span>💰 Tarifas y Pagos</span> ➔</a>
-      <a href="#instagram" class="mobile-link"><span>📸 Instagram @rossetaec <span style="font-size: 0.72rem; color: #e11d48; font-weight: 800;">(NUEVO)</span></span> ➔</a>
-      <a href="#faq" class="mobile-link"><span>❓ Preguntas Frecuentes</span> ➔</a>
+      <a class="btn btn-wa" href="https://wa.me/593984343514?text=Hola%2C+necesito+ayuda+con+mi+curso+de+Rosetta+Stone" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>WhatsApp
+      </a>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-container">
-      <div class="hero-content">
-        <div class="hero-pill">
-          <span class="hero-pill-badge">Garantizado</span> Aprobación 100% de Horas y Módulos
-        </div>
-        <h2 class="hero-title">
-          Resolvemos tu curso de <span class="highlight-blue">Rosetta Stone</span> por ti
-        </h2>
-        <p class="hero-desc">
-          Somos un grupo independiente de apoyo especializado para estudiantes universitarios. Hacemos todas tus tareas, horas de plataforma y evaluaciones nivel por nivel en tiempo récord. Tú solo envías tu reporte y pasas seguro.
-        </p>
-
-        <div class="hero-actions">
-          <a href="https://wa.me/593984343514?text=Hola%2C+quiero+cotizar+mi+curso+de+Rosetta+Stone" class="btn-primary" target="_blank">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Escríbenos por WhatsApp
-          </a>
-          <a href="#confianza" class="btn-secondary">Ver Video de Prueba</a>
-        </div>
-
-        <div class="hero-badges-bar">
-          <div class="hero-stat">
-            <h4>1,200+</h4>
-            <p>Alumnos Aprobados</p>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="sello"><i>A1 → C1</i> Para cualquier universidad</div>
+          <h1>Tu Rosetta Stone al 100%, por <span class="precio-h num">$20</span> todo el curso</h1>
+          <p class="lead">Nos encargamos de los módulos, las horas de plataforma y las evaluaciones de cada nivel. Tú sigues con tus materias y revisas el avance desde tu propia cuenta.</p>
+          <div class="hero-cta">
+            <a class="btn btn-wa" href="https://wa.me/593984343514?text=Hola%2C+quiero+cotizar+mi+curso+de+Rosetta+Stone" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp
+            </a>
+            <a class="btn btn-linea" href="#pruebas">Ver cursos terminados</a>
           </div>
-          <div class="hero-stat">
-            <h4>< 3 Días</h4>
-            <p>Por Nivel Completo</p>
+          <div class="ticket num">
+            <div><strong>$20</strong><span>todo el curso</span></div>
+            <div><strong>$10</strong><span>para empezar</span></div>
+            <div><strong>72 h</strong><span>por nivel</span></div>
           </div>
-          <div class="hero-stat">
-            <h4>100%</h4>
-            <p>Privado y Seguro</p>
+        </div>
+        <div class="telefono">
+          <video controls playsinline preload="metadata" poster="video-thumb-15.jpg" aria-label="Video grabado en la app de Rosetta Stone con lecciones completadas">
+            <source src="video-confianza.mp4" type="video/mp4">
+          </video>
+          <div class="nota">8 lecciones completadas</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pruebas" id="pruebas">
+      <div class="wrap">
+        <div class="titulo">
+          <span class="etiqueta">Pruebas reales</span>
+          <h2>Lo que nos escriben cuando terminamos</h2>
+          <p>Capturas de correos de la universidad y chats de estudiantes. Toca cualquiera para verla completa.</p>
+        </div>
+        <div class="pruebas-grid">
+          <button type="button" class="captura alta" data-img="evidencia-b1-aprobado.png">
+            <figure>
+              <img src="evidencia-b1-aprobado.png" alt="Correo institucional que confirma el plan de estudios de Rosetta Stone terminado al 100%" loading="lazy" width="720" height="1600">
+              <figcaption><b>Nivel B1 cerrado</b>Correo oficial: plan de estudios al 100% y caso resuelto.</figcaption>
+            </figure>
+          </button>
+          <div class="pila">
+            <button type="button" class="captura ancha" data-img="evidencia-whatsapp-a2-aprobado.png">
+              <figure>
+                <img src="evidencia-whatsapp-a2-aprobado.png" alt="Chat donde un estudiante cuenta que le llegó el correo de A2 completado y se habilitó B1" loading="lazy" width="1182" height="536">
+                <figcaption><b>«Ya me llegó el correo»</b>A2 completado y B1 habilitado.</figcaption>
+              </figure>
+            </button>
+            <button type="button" class="captura" data-img="evidencia-whatsapp-b1-agradecimiento.png">
+              <figure>
+                <img src="evidencia-whatsapp-b1-agradecimiento.png" alt="Chat de WhatsApp donde un estudiante agradece tras aprobar B1" loading="lazy" width="412" height="515">
+                <figcaption><b>«Muchas gracias por su ayuda»</b>Estudiante de B1, después del correo de aprobación.</figcaption>
+              </figure>
+            </button>
+            <button type="button" class="captura franja" data-img="evidencia-whatsapp-curso-completo.png">
+              <figure>
+                <img src="evidencia-whatsapp-curso-completo.png" alt="Mensaje: ya me respondieron, el curso está completo, muchas gracias" loading="lazy" width="1117" height="154">
+                <figcaption><b>«El curso está completo»</b>Respuesta del estudiante cuando el centro de idiomas revisó su cuenta.</figcaption>
+              </figure>
+            </button>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- CARD LATERAL CON LOGO -->
-      <div class="hero-visual">
-        <div class="hero-card">
-          <div class="hero-card-badge">Soporte Integral</div>
-          <img src="rosetta-logo.png" alt="Rosetta Stone Logo Oficial" class="hero-logo-large">
-          <h3>Rosetta Stone® Universitario</h3>
-          <p>Módulos, evaluaciones orales, gramática y horas validadas con precisión académica.</p>
-          <div class="hero-card-tags">
-            <span class="hero-tag">Nivel A1 & A2</span>
-            <span class="hero-tag">Niveles A1 a C1</span>
-            <span class="hero-tag">Focused Skills</span>
-          </div>
+    <section id="como">
+      <div class="wrap">
+        <div class="titulo">
+          <h2>Cómo trabajamos tu curso</h2>
+          <p>Cuatro pasos, y en cada uno puedes ver el avance desde tu cuenta de Rosetta.</p>
         </div>
+        <ol class="pasos">
+          <li><h3>Nos escribes</h3><p>Por WhatsApp nos dices en qué nivel estás y cuánto te falta.</p></li>
+          <li><h3>Nos das tu acceso</h3><p>Solo el de Rosetta Stone. No pedimos tu correo ni la clave del sistema de tu universidad.</p></li>
+          <li><h3>Avanzamos por nivel</h3><p>Cada nivel, con sus 25 módulos, queda listo en menos de 72 horas.</p></li>
+          <li><h3>Descargas tu reporte</h3><p>Horas y notas listas para enviar a tu docente o al centro de idiomas.</p></li>
+        </ol>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── SECCIÓN VIDEO DE CONFIANZA ── -->
-  <section id="confianza" class="video-section">
-    <div class="container">
-      <div class="video-grid">
-        <!-- Mockup Teléfono con Video en Alta Calidad -->
-        <div class="video-phone-wrap">
-          <div class="video-phone-screen">
-            <video controls playsinline preload="metadata" poster="video-thumb-15.jpg">
-              <source src="video-confianza.mp4" type="video/mp4">
-              Tu navegador no soporta el video.
-            </video>
+    <section class="precio-sec" id="precio">
+      <div class="wrap precio-grid">
+        <div>
+          <div class="titulo" style="margin-bottom: 24px;">
+            <h2>Todos tus niveles, un solo precio</h2>
+            <p>No cobramos por módulo ni por nivel. Lo que te asignen, de A1 a C1, entra en los $20.</p>
           </div>
+          <table class="tabla">
+            <thead><tr><th>Nivel</th><th>Qué hacemos</th><th>Incluido</th></tr></thead>
+            <tbody>
+              <tr><td>A1</td><td>25 módulos, tareas y horas</td><td>Sí</td></tr>
+              <tr><td>A2</td><td>25 módulos, tareas y horas</td><td>Sí</td></tr>
+              <tr><td>B1</td><td>25 módulos, tareas y horas</td><td>Sí</td></tr>
+              <tr><td>B2</td><td>Evaluaciones y horas</td><td>Sí</td></tr>
+              <tr><td>C1</td><td>Evaluaciones y horas</td><td>Sí</td></tr>
+              <tr><td>Extra</td><td>Focused Skills: gramática, escucha y habla</td><td>Sí</td></tr>
+            </tbody>
+          </table>
+          <p class="nota-tabla">Repetir la materia de idioma en la universidad puede costar más de $140.</p>
         </div>
 
-        <!-- Información de Confianza -->
-        <div class="video-trust-info">
-          <div class="trust-pill-tag">100% Confiable y Verificado</div>
-          <h3>Mira en vivo cómo dejamos los cursos aprobados</h3>
-          <p>
-            No arriesgues tu dinero ni tu récord académico con promesas vacías. En este video puedes observar directamente la plataforma oficial de Rosetta Stone con todas las lecciones marcadas en verde, horas cumplidas y evaluaciones completadas al 100%.
-          </p>
-
-          <ul class="trust-points-list">
-            <li>
-              <div class="trust-bullet">✓</div>
-              <span><strong>Módulos completos:</strong> Cada unidad resuelta con el puntaje requerido por el instituto de idiomas.</span>
-            </li>
-            <li>
-              <div class="trust-bullet">✓</div>
-              <span><strong>Horas reales:</strong> El sistema de la U registra el tiempo de conexión exacto y reglamentario.</span>
-            </li>
-            <li>
-              <div class="trust-bullet">✓</div>
-              <span><strong>Comprobantes al instante:</strong> Descargas tu certificado de notas oficial apenas terminemos.</span>
-            </li>
+        <aside class="tarjeta-precio">
+          <div class="monto num"><small>$</small>20</div>
+          <p class="bajo">Por todo el curso, no por nivel</p>
+          <div class="mitades num">
+            <div><strong>$10</strong><span>al empezar</span></div>
+            <div><strong>$10</strong><span>cuando veas tu A1 listo</span></div>
+          </div>
+          <ul>
+            <li>100% de las horas de plataforma</li>
+            <li>Menos de 72 horas por nivel</li>
+            <li>Transferencia Banco Pichincha o Deuna</li>
           </ul>
-
-          <a href="https://wa.me/593984343514?text=Hola%2C+vi+el+video+de+Rosetta+y+quiero+contratar+el+servicio" class="btn-primary" target="_blank">
-            Asegurar mi Nivel por WhatsApp
+          <a class="btn btn-wa" href="https://wa.me/593984343514?text=Hola%2C+quiero+contratar+el+curso+de+Rosetta+Stone+por+%2420" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Empezar con $10
           </a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="frase">
+      <div class="wrap">
+        <blockquote>Más de 60 horas frente a la pantalla, o <span>$20</span> y tiempo libre para tus exámenes de carrera.</blockquote>
+      </div>
+    </section>
+
+    <section class="faq" id="preguntas">
+      <div class="wrap faq-grid">
+        <div class="titulo">
+          <h2>Preguntas que nos hacen</h2>
+          <p>¿Otra duda? Escríbenos al <a href="https://wa.me/593984343514" target="_blank" rel="noopener">098 434 3514</a>.</p>
+        </div>
+        <div>
+          <details>
+            <summary>¿Quiénes son? ¿Son de la universidad?</summary>
+            <p>Somos un grupo independiente que apoya a estudiantes universitarios. No somos tu universidad ni Rosetta Stone. Los $20 son por el tiempo de nuestro equipo resolviendo tus lecciones y módulos.</p>
+          </details>
+          <details>
+            <summary>¿Es seguro darles mi acceso de Rosetta?</summary>
+            <p>Solo entramos a la plataforma de Rosetta Stone para hacer las tareas. No pedimos tu correo personal ni la clave del sistema académico de tu universidad.</p>
+          </details>
+          <details>
+            <summary>¿Cómo pago?</summary>
+            <p>Por transferencia o depósito a Banco Pichincha, o por Deuna. Pagas $10 al empezar, terminamos tu A1 para que lo compruebes y luego pagas los otros $10 para el resto de niveles.</p>
+          </details>
+          <details>
+            <summary>¿Cuánto se demoran?</summary>
+            <p>Cada nivel completo, con sus 25 módulos, queda listo en menos de 72 horas. Te avisamos para que descargues tu reporte.</p>
+          </details>
+          <details>
+            <summary>Estudio en otra universidad u otro país, ¿igual me sirve?</summary>
+            <p>Sí. Trabajamos sobre la plataforma de Rosetta Stone, así que da igual la universidad. Escríbenos con tu nivel y te decimos cómo avanzar.</p>
+          </details>
         </div>
       </div>
-      <!-- Bloque de Evidencias Reales de Aprobación -->
-      <div class="trust-evidence-block">
-        <div class="evidence-head">
-          <div class="evidence-badge-tag">Evidencias Reales de Aprobación</div>
-          <h4>Comprobantes y Testimonios de Estudiantes</h4>
-          <p>Mira las respuestas oficiales enviadas a los correos institucionales de estudiantes a quienes ya les resolvimos y aprobamos sus niveles.</p>
+    </section>
+
+    <section class="cierre">
+      <div class="wrap cierre-grid">
+        <div>
+          <h2>Mándanos tu nivel y empezamos hoy</h2>
+          <p>Te respondemos por WhatsApp al 098 434 3514.</p>
         </div>
-
-        <div class="evidence-grid">
-          <!-- Evidencia 1 -->
-          <div class="evidence-card">
-            <div class="evidence-img-wrap" onclick="openLightbox('evidencia-uleam-b1-aprobado.png', 'Correo Oficial ULEAM: ¡Felicitaciones! Plan de Estudios Rosetta Stone Finalizado al 100% y Caso Resuelto')">
-              <img src="evidencia-uleam-b1-aprobado.png" alt="Confirmación oficial de finalización B1 ULEAM" loading="lazy">
-              <span class="evidence-zoom-hint">🔍 Ampliar</span>
-            </div>
-            <div class="evidence-content">
-              <div class="evidence-tag evidence-tag-official">✓ Correo Oficial de Aprobación</div>
-              <h5>Aprobación Completa Nivel B1</h5>
-              <p>Notificación oficial de plataforma confirmando que se completaron todos los módulos y el caso pasa a <strong>RESUELTO</strong> para entrega de certificado.</p>
-              <button type="button" class="btn-view-evidence" onclick="openLightbox('evidencia-uleam-b1-aprobado.png', 'Correo Oficial ULEAM: ¡Felicitaciones! Plan de Estudios Rosetta Stone Finalizado al 100% y Caso Resuelto')">
-                Ver Correo Completo
-              </button>
-            </div>
-          </div>
-
-          <!-- Evidencia 2 -->
-          <div class="evidence-card">
-            <div class="evidence-img-wrap" onclick="openLightbox('evidencia-whatsapp-b1-agradecimiento.png', 'Chat de WhatsApp: Estudiante agradeciendo la ayuda tras recibir el correo de aprobación oficial')">
-              <img src="evidencia-whatsapp-b1-agradecimiento.png" alt="Testimonio WhatsApp estudiante B1 aprobado" loading="lazy">
-              <span class="evidence-zoom-hint">🔍 Ampliar</span>
-            </div>
-            <div class="evidence-content">
-              <div class="evidence-tag evidence-tag-whatsapp">💬 Chat WhatsApp Verificado</div>
-              <h5>«Muchas gracias por su ayuda»</h5>
-              <p>Estudiante confirmando por chat la recepción inmediata del reporte con todos los módulos en verde y agradeciendo el servicio brindado.</p>
-              <button type="button" class="btn-view-evidence" onclick="openLightbox('evidencia-whatsapp-b1-agradecimiento.png', 'Chat de WhatsApp: Estudiante agradeciendo la ayuda tras recibir el correo de aprobación oficial')">
-                Ver Conversación
-              </button>
-            </div>
-          </div>
-
-          <!-- Evidencia 3 -->
-          <div class="evidence-card">
-            <div class="evidence-img-wrap" onclick="openLightbox('evidencia-whatsapp-curso-completo.png', 'Chat de WhatsApp: «Hola, ya me respondieron, el curso está completo, muchas gracias»')">
-              <img src="evidencia-whatsapp-curso-completo.png" alt="Estudiante confirma curso completado al 100%" loading="lazy">
-              <span class="evidence-zoom-hint">🔍 Ampliar</span>
-            </div>
-            <div class="evidence-content">
-              <div class="evidence-tag evidence-tag-student">⭐ Testimonio de Alumno</div>
-              <h5>«El curso está completo, gracias»</h5>
-              <p>Respuesta directa del estudiante una vez que el centro de idiomas revisó su cuenta oficial y validó el cumplimiento total.</p>
-              <button type="button" class="btn-view-evidence" onclick="openLightbox('evidencia-whatsapp-curso-completo.png', 'Chat de WhatsApp: «Hola, ya me respondieron, el curso está completo, muchas gracias»')">
-                Ver Testimonio
-              </button>
-            </div>
-          </div>
-
-          <!-- Evidencia 4 -->
-          <div class="evidence-card">
-            <div class="evidence-img-wrap" onclick="openLightbox('evidencia-whatsapp-a2-aprobado.png', 'Notificación Oficial: Nivel A2 completado y habilitación del siguiente nivel B1')">
-              <img src="evidencia-whatsapp-a2-aprobado.png" alt="Confirmación oficial de nivel A2 completado" loading="lazy">
-              <span class="evidence-zoom-hint">🔍 Ampliar</span>
-            </div>
-            <div class="evidence-content">
-              <div class="evidence-tag evidence-tag-official">✓ Promoción de Nivel</div>
-              <h5>Habilitación de A2 a B1</h5>
-              <p>«Amigo ya me llegó el correo... quiere decir que completó el nivel A2, por lo tanto, se habilita el siguiente nivel B1».</p>
-              <button type="button" class="btn-view-evidence" onclick="openLightbox('evidencia-whatsapp-a2-aprobado.png', 'Notificación Oficial: Nivel A2 completado y habilitación del siguiente nivel B1')">
-                Ver Notificación
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ── SECCIÓN INSTAGRAM OFICIAL ── -->
-  <section id="instagram" class="instagram-section">
-    <div class="container">
-      <div class="instagram-card-wrap">
-        <div class="instagram-card-content">
-          <div class="instagram-badge-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </div>
-          <div style="display: inline-flex; align-items: center; gap: 0.4rem; background: #ffe4e6; color: #e11d48; padding: 0.28rem 0.8rem; border-radius: 50px; font-size: 0.76rem; font-weight: 800; text-transform: uppercase; margin-bottom: 0.6rem; letter-spacing: 0.5px;">
-            <span>✨</span> Perfil Recién Creado
-          </div>
-          <h3>Síguenos en Instagram</h3>
-          <span class="ig-handle">@rossetaec</span>
-          <p>
-            <strong>¡Recién abrimos nuestro perfil oficial!</strong> Creamos esta cuenta para que estudiantes de cualquier universidad puedan consultar comprobantes al día, testimonios reales y comunicados sobre el cierre de plataforma. ¡Sé de los primeros en seguirnos!
-          </p>
-          <a href="https://www.instagram.com/rossetaec/" class="btn-instagram-big" target="_blank">
-            Ver Perfil Oficial @rossetaec
-          </a>
-        </div>
-
-        <!-- Preview Box Instagram -->
-        <div class="instagram-preview-box">
-          <div class="ig-avatar">
-            <div class="ig-avatar-inner">
-              <img src="rosetta-logo.png" alt="Avatar RosettaEC">
-            </div>
-          </div>
-          <div class="ig-preview-name">RosettaEC Oficial</div>
-          <div class="ig-preview-tag">@rossetaec · Cuenta Nueva Oficial</div>
-          <p style="font-size: 0.88rem; color: var(--text-gray); margin-bottom: 1rem;">
-            Perfil recién estrenado para compartir evidencias verificadas, fechas límites y apoyo directo para estudiantes universitarios.
-          </p>
-          <div class="ig-stats-row">
-            <div class="ig-stat-col">
-              <strong>Nuevo</strong>
-              <span>Perfil</span>
-            </div>
-            <div class="ig-stat-col">
-              <strong>100%</strong>
-              <span>Garantía</span>
-            </div>
-            <div class="ig-stat-col">
-              <strong>Ecuador &amp; Latinoamérica</strong>
-              <span>Manabí</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section id="proceso">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-eyebrow">Metodología</span>
-        <h2 class="section-heading">¿Cómo funciona el servicio?</h2>
-        <p class="section-subtitle">Un proceso claro, seguro y por etapas para que compruebes tu avance sin riesgos.</p>
-      </div>
-
-      <div class="steps-wrapper">
-        <div class="step-box">
-          <div class="step-number">1</div>
-          <h3>Nos escribes</h3>
-          <p>Contáctanos por WhatsApp indicando qué nivel estás cursando en tu universidad y cuánto te falta para terminar.</p>
-        </div>
-
-        <div class="step-box">
-          <div class="step-number">2</div>
-          <h3>Acceso Seguro</h3>
-          <p>Nos compartes tus credenciales de Rosetta. Ingresamos de manera individual y discreta a resolver tus lecciones.</p>
-        </div>
-
-        <div class="step-box">
-          <div class="step-number">3</div>
-          <h3>Entrega por Etapas</h3>
-          <p>Completamos cada nivel (25 módulos) en menos de 3 días. Verificas tu avance directamente en tu plataforma.</p>
-        </div>
-
-        <div class="step-box">
-          <div class="step-number">4</div>
-          <h3>Pase Garantizado</h3>
-          <p>Descargas tu reporte de horas y notas para secretaría. ¡Nivel superado y requisito de idioma aprobado sin estrés!</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LEVELS -->
-  <section id="niveles" style="background-color: var(--bg-alt);">
-    <div class="container">
-      <div class="levels-card-wrap">
-        <div class="section-head" style="margin-bottom: 2rem;">
-          <span class="section-eyebrow">Cobertura Universitaria</span>
-          <h2 class="section-heading">Todos los niveles incluidos en un solo pago</h2>
-          <p class="section-subtitle">No cobramos por módulo suelto ni sorpresas. Todo tu programa queda cubierto.</p>
-        </div>
-
-        <div class="levels-grid">
-          <div class="level-item">
-            <span class="level-item-badge">Básico</span>
-            <h4>Nivel A1</h4>
-            <p>25 Módulos y Tareas</p>
-          </div>
-          <div class="level-item">
-            <span class="level-item-badge">Elemental</span>
-            <h4>Nivel A2</h4>
-            <p>25 Módulos y Tareas</p>
-          </div>
-          <div class="level-item">
-            <span class="level-item-badge">Intermedio</span>
-            <h4>Nivel B1</h4>
-            <p>25 Módulos y Tareas</p>
-          </div>
-          <div class="level-item">
-            <span class="level-item-badge">Avanzado</span>
-            <h4>Niveles B2 &amp; C1</h4>
-            <p>Evaluaciones y Horas</p>
-          </div>
-          <div class="level-item">
-            <span class="level-item-badge">Especial</span>
-            <h4>Focused Skills</h4>
-            <p>Grammar & Pronunciation</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICING -->
-  <section id="precio">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-eyebrow">Tarifa Transparente</span>
-        <h2 class="section-heading">Una sola inversión para todo tu curso</h2>
-        <p class="section-subtitle">Evita pagar más de $140 en aranceles universitarios por reprobar la materia.</p>
-      </div>
-
-      <div class="pricing-container">
-        <div class="pricing-badge-top">Curso Completo Garantizado</div>
-        <h3>Todos tus Niveles Asignados</h3>
-        <p class="pricing-sub">De principio a fin sin costos adicionales</p>
-
-        <div class="pricing-amount-block">
-          <span class="price-sym">$</span>
-          <span class="price-main">20</span>
-          <span class="price-dec">.00</span>
-        </div>
-        <div class="price-total-tag">Pago total por todo el curso (no es por nivel)</div>
-
-        <ul class="features-list">
-          <li>
-            <div class="check-bullet">✓</div>
-            <span>Resolución de todos tus niveles asignados (A1, A2, B1, B2 y C1)</span>
-          </li>
-          <li>
-            <div class="check-bullet">✓</div>
-            <span>Cumplimiento del 100% de horas de plataforma</span>
-          </li>
-          <li>
-            <div class="check-bullet">✓</div>
-            <span>Focused Skills incluidos (Gramática, Escucha, Habla)</span>
-          </li>
-          <li>
-            <div class="check-bullet">✓</div>
-            <span>Entrega ultra rápida en menos de 72 horas por nivel</span>
-          </li>
-          <li>
-            <div class="check-bullet">✓</div>
-            <span>Transferencia bancaria directa (Banco Pichincha / Deuna)</span>
-          </li>
-        </ul>
-
-        <div class="pricing-highlight-box">
-          <h5>💡 Facilidad de Pago: Mitad y Mitad</h5>
-          <p>
-            Pagas la mitad ($10) al inicio para comenzar. Te completamos y verificamos todo el <strong>Nivel A1</strong> para que compruebes la calidad de nuestro trabajo, y luego abonas los $10 restantes para culminar todos tus niveles asignados.
-          </p>
-        </div>
-
-        <a href="https://wa.me/593984343514?text=Hola%2C+quiero+contratar+el+servicio+de+Rosetta+Stone" class="btn-primary" style="width: 100%; justify-content: center;" target="_blank">
-          Contratar Ahora por WhatsApp
+        <a class="btn btn-wa" href="https://wa.me/593984343514?text=Hola%2C+quiero+resolver+mi+curso+de+Rosetta+Stone" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp
         </a>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- COMPARISON -->
-  <section style="background-color: var(--bg-alt);">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-eyebrow">Comparativa Real</span>
-        <h2 class="section-heading">¿Por qué te conviene asegurar tu curso?</h2>
-      </div>
-
-      <div class="comparison-wrapper">
-        <div class="comp-box comp-danger">
-          <h4>❌ Sin el Servicio</h4>
-          <ul class="comp-items">
-            <li>• Más de 60 horas de tediosas lecciones frente a la pantalla</li>
-            <li>• Riesgo de atrasarte con tus materias principales de carrera</li>
-            <li>• Reprobar el requisito de idioma y atrasar tu graduación</li>
-            <li>• Cobro de aranceles de más de $140 por repetición en la U</li>
-            <li>• Estrés al final de semestre por fechas límite de entrega</li>
-          </ul>
-        </div>
-
-        <div class="comp-box comp-success">
-          <h4>✅ Con RosettaEC</h4>
-          <ul class="comp-items">
-            <li>• Tiempo 100% libre para tus exámenes y proyectos</li>
-            <li>• Avance verificado de 25 módulos en menos de 3 días</li>
-            <li>• Tu requisito universitario queda aprobado y a tiempo</li>
-            <li>• Solo $20 en total (ahorro de más de $120)</li>
-            <li>• Facilidad de pago en dos partes ($10 y $10) con total garantía</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-eyebrow">Preguntas Frecuentes</span>
-        <h2 class="section-heading">Todo lo que necesitas saber</h2>
-      </div>
-
-      <div class="faq-wrapper">
-        <div class="faq-card">
-          <button class="faq-trigger">
-            <span>¿Quiénes son ustedes y qué relación tienen con la U?</span>
-            <span class="faq-arrow">▼</span>
-          </button>
-          <div class="faq-body">
-            <p>Somos un grupo independiente de apoyo especializado para estudiantes universitarios. No somos la universidad ni Rosetta Stone oficial. El curso de idiomas que imparte la universidad es gratuito; lo que cobramos ($20) es por el tiempo y dedicación de nuestro equipo en resolver todas las lecciones y módulos por ti en la plataforma.</p>
-          </div>
-        </div>
-
-        <div class="faq-card">
-          <button class="faq-trigger">
-            <span>¿Es seguro compartir mis accesos de Rosetta?</span>
-            <span class="faq-arrow">▼</span>
-          </button>
-          <div class="faq-body">
-            <p>Totalmente seguro. Solo ingresamos directamente a la plataforma de Rosetta Stone para cumplir las tareas. No solicitamos ni manipulamos tu correo personal, contraseñas de SGA ni ningún otro servicio universitario sensible.</p>
-          </div>
-        </div>
-
-        <div class="faq-card">
-          <button class="faq-trigger">
-            <span>¿Cómo se realiza el pago por transferencia?</span>
-            <span class="faq-arrow">▼</span>
-          </button>
-          <div class="faq-body">
-            <p>El pago se realiza mediante transferencia o depósito a nuestra cuenta de ahorros de Banco Pichincha. Manejamos el esquema de mitad y mitad: abonas la mitad, completamos y validamos tu A1, y abonas el restante para culminar los demás niveles asignados.</p>
-          </div>
-        </div>
-
-        <div class="faq-card">
-          <button class="faq-trigger">
-            <span>¿Cuánto tiempo toma tener todo el curso listo?</span>
-            <span class="faq-arrow">▼</span>
-          </button>
-          <div class="faq-body">
-            <p>Cada nivel completo (sus 25 módulos correspondientes) se resuelve en menos de 72 horas. Te avisamos de inmediato para que descargues tu certificado y lo envíes a tu docente o instituto de idiomas.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA FINAL -->
-  <section style="padding-top: 0;">
-    <div class="container">
-      <div class="cta-banner-wrap">
-        <h3>¿Listo para liberarte de Rosetta Stone?</h3>
-        <p>Escríbenos hoy por WhatsApp y resolvemos tu primer nivel en menos de 3 días con garantía total.</p>
-        <a href="https://wa.me/593984343514?text=Hola%2C+quiero+resolver+mi+curso+de+Rosetta+Stone" class="btn-cta-white" target="_blank">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Hablar con un Asesor
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
-    <div class="container">
-      <div class="footer-brand">
-        <img src="rosetta-logo.png" alt="Rosetta Stone Logo" class="footer-logo">
-        <strong style="color: var(--rosetta-navy); font-size: 1.05rem;">RosettaEC</strong>
-      </div>
-      <p>© 2026 RosettaEC — Soporte Estudiantil Universitario (A1 a C1)</p>
-      <div class="footer-links-list">
-        <a href="https://www.instagram.com/rossetaec/" target="_blank">Instagram Oficial @rossetaec</a>
-        <a href="https://wa.me/593984343514" target="_blank">WhatsApp Directo (+593 98 434 3514)</a>
-      </div>
+    <div class="wrap">
+      <span>© 2026 RosettaEC · Apoyo para estudiantes universitarios, de A1 a C1</span>
+      <a href="https://wa.me/593984343514" target="_blank" rel="noopener">WhatsApp +593 98 434 3514</a>
     </div>
   </footer>
 
-  <!-- WHATSAPP FLOAT BUTTON -->
-  <a href="https://wa.me/593984343514?text=Hola%2C+quiero+informaci%C3%B3n+sobre+el+servicio+de+Rosetta" class="whatsapp-float-btn" target="_blank" title="Escríbenos por WhatsApp">
-    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-    </svg>
+  <a class="wa-flota" id="waFlota" href="https://wa.me/593984343514?text=Hola%2C+quiero+informaci%C3%B3n+sobre+el+curso+de+Rosetta+Stone" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp
   </a>
 
-  <!-- SCRIPTS -->
-  <script>
-    // FAQ Accordion
-    document.querySelectorAll('.faq-trigger').forEach(button => {
-      button.addEventListener('click', () => {
-        const card = button.parentElement;
-        const body = card.querySelector('.faq-body');
-        const isOpen = card.classList.contains('open');
-
-        document.querySelectorAll('.faq-card').forEach(c => {
-          c.classList.remove('open');
-          c.querySelector('.faq-body').style.maxHeight = null;
-        });
-
-        if (!isOpen) {
-          card.classList.add('open');
-          body.style.maxHeight = body.scrollHeight + 'px';
-        }
-      });
-    });
-
-    // Menú Móvil Toggle
-    const menuToggle = document.getElementById('menuToggle');
-    const mobileMenu = document.getElementById('mobileMenu');
-
-    if (menuToggle && mobileMenu) {
-      menuToggle.addEventListener('click', () => {
-        mobileMenu.classList.toggle('open');
-      });
-
-      document.querySelectorAll('.mobile-link').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileMenu.classList.remove('open');
-        });
-      });
-    }
-  </script>
-
-  <!-- LIGHTBOX MODAL PARA EVIDENCIAS -->
-  <div id="lightboxModal" class="lightbox-overlay" onclick="closeLightbox(event)">
-    <div class="lightbox-content">
-      <button type="button" class="lightbox-close" onclick="closeLightbox(event)" aria-label="Cerrar">✕</button>
-      <img id="lightboxImg" class="lightbox-img" src="" alt="Evidencia ampliada">
-      <div id="lightboxCaption" class="lightbox-caption"></div>
-    </div>
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Captura ampliada">
+    <button type="button" aria-label="Cerrar">✕</button>
+    <img id="lbImg" src="" alt="Captura ampliada">
   </div>
 
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  </svg>
+
   <script>
-    function openLightbox(src, caption) {
-      const modal = document.getElementById('lightboxModal');
-      const img = document.getElementById('lightboxImg');
-      const cap = document.getElementById('lightboxCaption');
-      img.src = src;
-      cap.textContent = caption;
-      modal.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    }
+    // Botón flotante: oculto mientras se ve el hero
+    const flota = document.getElementById('waFlota');
+    new IntersectionObserver(([e]) => flota.classList.toggle('ver', !e.isIntersecting), { threshold: 0.05 })
+      .observe(document.getElementById('inicio'));
 
-    function closeLightbox(e) {
-      if (e.target.id === 'lightboxModal' || e.target.classList.contains('lightbox-close') || e.type === 'keydown') {
-        const modal = document.getElementById('lightboxModal');
-        modal.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-    }
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeLightbox(e);
-    });
+    // Lightbox de capturas
+    const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg');
+    document.querySelectorAll('.captura').forEach(b => b.addEventListener('click', () => {
+      lbImg.src = b.dataset.img; lbImg.alt = b.querySelector('img').alt;
+      lb.classList.add('abierto'); document.body.style.overflow = 'hidden';
+    }));
+    const cerrar = () => { lb.classList.remove('abierto'); document.body.style.overflow = ''; };
+    lb.addEventListener('click', e => { if (e.target !== lbImg) cerrar(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
   </script>
-
 </body>
 </html>
